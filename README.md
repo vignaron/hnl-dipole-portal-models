@@ -36,7 +36,10 @@ For FeynCalc/FeynArts, copy the model pair into the FeynArts `Models` directory,
 
 The dipole-portal extension was implemented by Natascia Vignaroli using FeynRules.
 
-The current manuscript is *Indirect probes of heavy neutral leptons through the dipole portal at FCC-ee* (in preparation). The direct-search theory is discussed in N. Vignaroli, *New avenues for the neutrino dipole portal exploration at the energy frontier*, JHEP 10 (2025) 125, arXiv:2507.01130. These models were used in the analyses presented in the associated publications.
+These models were used in the following studies:
+
+- N. Vignaroli, "Indirect probes of heavy neutral leptons through the dipole portal at FCC-ee", [arXiv:2611.05501](https://arxiv.org/abs/2611.05501).
+- N. Vignaroli, "New avenues for the neutrino dipole portal exploration at the energy frontier", JHEP 10 (2025) 125, [arXiv:2507.01130](https://arxiv.org/abs/2507.01130).
 
 ## Validation scope
 
